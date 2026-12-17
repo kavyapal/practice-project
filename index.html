@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build My Bike — Cycles, E-Bikes &amp; Accessories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ======================== HEADER ======================== -->
+  <header class="hdr-wrap">
+    <div class="hdr">
+      <!-- Top Utility Bar -->
+      <div class="hdr-topline hdr-topline--dark">
+        <div class="container hdr-topline-inner">
+          <div class="hdr-topline-left">
+            <ul class="social-list">
+              <li>
+                <a href="#facebook" aria-label="Facebook" title="Facebook">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#instagram" aria-label="Instagram" title="Instagram">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="hdr-topline-right">
+            <div class="hdr-inline-links">
+              <a href="#newsletter" class="js-open-modal" data-modal="newsletterModal">NEWSLETTER</a>
+              <span class="sep">|</span>
+              <a href="#register-bike" class="js-open-modal" data-modal="registerModal">REGISTER MY BIKE</a>
+            </div>
+            <div class="hdr-currency">
+              <button type="button" class="currency-btn" id="currencyToggle" aria-expanded="false">
+                <span id="currencyLabel">INR Rupees</span>
+                <svg class="caret-icon" viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+              </button>
+              <ul class="currency-dropdown" id="currencyDropdown">
+                <li><button type="button" data-currency="INR" data-label="INR Rupees" class="active">INR Rupees</button></li>
+                <li><button type="button" data-currency="USD" data-label="USD Dollars">USD Dollars</button></li>
+                <li><button type="button" data-currency="EUR" data-label="EUR Euro">EUR Euro</button></li>
+              </ul>
+            </div>
+            <a href="#account" class="hdr-account-link js-open-modal" data-modal="accountModal">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <span>ACCOUNT</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation Bar -->
+      <div class="hdr-content" id="mainHeader">
+        <div class="container hdr-content-inner">
+          <!-- Mobile Hamburger -->
+          <button type="button" class="mobilemenu-toggle" id="mobileMenuBtn" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+
+          <!-- Brand Logo -->
+          <div class="hdr-logo">
+            <a href="#top" class="brand-lockup" aria-label="Build My Bike Home">
+              <img src="assets/images/logo.jpg" alt="Build My Bike Logo" class="brand-logo-img" />
+              <div class="brand-wordmark">
+                <span class="brand-wordmark-top">BUILD MY</span>
+                <span class="brand-wordmark-sub">BIKE</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Primary Mega-Menu Navigation -->
+          <nav class="hdr-nav" aria-label="Primary Navigation">
+            <ul class="mmenu">
+              <li class="mmenu-item is-active">
+                <a href="#top" class="mmenu-link">HOME</a>
+              </li>
+
+              <li class="mmenu-item has-submenu">
+                <a href="#company" class="mmenu-link">
+                  COMPANY
+                  <svg class="nav-caret" viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+                </a>
+                <div class="mmenu-submenu mmenu-submenu--compact">
+                  <div class="mmenu-submenu-inside">
+                    <div class="mmenu-col">
+                      <ul class="submenu-list">
+                        <li><a href="#about">About Build My Bike</a></li>
+                        <li><a href="#custom-studio">Custom Build Studio</a></li>
+                        <li><a href="#dealers">Store &amp; Dealer Locator</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="mmenu-item has-submenu">
+                <a href="#brands" class="mmenu-link">
+                  BRANDS
+                  <svg class="nav-caret" viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+                </a>
+                <div class="mmenu-submenu">
+                  <div class="container mmenu-submenu-inside mmenu-grid-2">
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">International Brands</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#raleigh">Raleigh</a></li>
+                        <li><a href="#polygon">Polygon</a></li>
+                        <li><a href="#marin">Marin Bikes</a></li>
+                        <li><a href="#java">Java Bikes</a></li>
+                        <li><a href="#tern">Tern Bicycles</a></li>
+                        <li><a href="#bmc">BMC Switzerland</a></li>
+                      </ul>
+                    </div>
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">Components &amp; Gear</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#shimano">Shimano</a></li>
+                        <li><a href="#kmc">KMC Chains</a></li>
+                        <li><a href="#sram">SRAM</a></li>
+                        <li><a href="#schwalbe">Schwalbe Tires</a></li>
+                        <li><a href="#3t">3T Cycling</a></li>
+                        <li><a href="#cateye">CatEye</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="mmenu-item has-submenu">
+                <a href="#bikes" class="mmenu-link">
+                  BIKES
+                  <svg class="nav-caret" viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+                </a>
+                <div class="mmenu-submenu">
+                  <div class="container mmenu-submenu-inside mmenu-grid-3">
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">By Categories</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#ebikes">Electric Bikes</a></li>
+                        <li><a href="#mtb">Mountain Bikes (MTB)</a></li>
+                        <li><a href="#hybrid">Hybrid &amp; City Bikes</a></li>
+                        <li><a href="#road">Road &amp; Gravel Bikes</a></li>
+                        <li><a href="#folding">Folding Bikes</a></li>
+                        <li><a href="#kids">Kids &amp; Junior Bikes</a></li>
+                      </ul>
+                    </div>
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">By Sizes</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#size-29">29" Wheel</a></li>
+                        <li><a href="#size-275">27.5" Wheel</a></li>
+                        <li><a href="#size-26">26" Wheel</a></li>
+                        <li><a href="#size-700c">700C Road / Hybrid</a></li>
+                        <li><a href="#size-20">20" &amp; 24" Junior</a></li>
+                      </ul>
+                    </div>
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">By Gender</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#men">Men's Bikes</a></li>
+                        <li><a href="#women">Women's Bikes</a></li>
+                        <li><a href="#unisex">Unisex Bikes</a></li>
+                        <li><a href="#boys-girls">Kids (Boys &amp; Girls)</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="mmenu-item has-submenu">
+                <a href="#spares" class="mmenu-link">
+                  SPARES / ACCESSORIES
+                  <svg class="nav-caret" viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+                </a>
+                <div class="mmenu-submenu">
+                  <div class="container mmenu-submenu-inside mmenu-grid-4">
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">Rider Gear</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#helmets">Helmets</a></li>
+                        <li><a href="#gloves">Cycling Gloves</a></li>
+                        <li><a href="#eyewear">Eyewear</a></li>
+                        <li><a href="#jerseys">Jerseys &amp; Shorts</a></li>
+                      </ul>
+                    </div>
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">Bike Essentials</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#lights">Lights &amp; Bells</a></li>
+                        <li><a href="#locks">Locks &amp; Security</a></li>
+                        <li><a href="#pumps">Pumps &amp; Tool Kits</a></li>
+                        <li><a href="#bottles">Bottles &amp; Cages</a></li>
+                      </ul>
+                    </div>
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">Drivetrain &amp; Brakes</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#chains">Chains &amp; Cassettes</a></li>
+                        <li><a href="#derailleurs">Derailleurs</a></li>
+                        <li><a href="#brakes">Disc &amp; Rim Brakes</a></li>
+                        <li><a href="#pedals">Pedals &amp; Cranks</a></li>
+                      </ul>
+                    </div>
+                    <div class="mmenu-col">
+                      <h4 class="submenu-title">Wheels &amp; Cockpit</h4>
+                      <ul class="submenu-list">
+                        <li><a href="#tires">Tires &amp; Tubes</a></li>
+                        <li><a href="#saddles">Saddles &amp; Grips</a></li>
+                        <li><a href="#handlebars">Handlebars &amp; Stems</a></li>
+                        <li><a href="#racks">Racks &amp; Mudguards</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="mmenu-item">
+                <a href="#sale" class="mmenu-link mmenu-link--sale">
+                  <span class="menu-label">HOT</span>
+                  SALE
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Right Action Icons -->
+          <div class="hdr-links-wrap">
+            <button type="button" class="hdr-icon-btn" id="searchToggle" aria-label="Search">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+            <button type="button" class="hdr-icon-btn hdr-icon-account-mobile js-open-modal" data-modal="accountModal" aria-label="Account">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </button>
+            <button type="button" class="minicart-link" id="cartToggle" aria-label="Shopping Cart">
+              <span class="minicart-icon-wrap">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                <span class="minicart-qty">0</span>
+              </span>
+              <span class="minicart-total" id="cartTotalLabel">INR 0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Header (fades in on scroll, matching Suncross) -->
+    <div class="hdr-content hdr-content-sticky" id="stickyHeader" aria-hidden="true">
+      <div class="container hdr-content-inner">
+        <div class="hdr-logo">
+          <a href="#top" class="brand-lockup" aria-label="Build My Bike Home">
+            <img src="assets/images/logo.jpg" alt="Build My Bike Logo" class="brand-logo-img" />
+            <div class="brand-wordmark">
+              <span class="brand-wordmark-top">BUILD MY</span>
+              <span class="brand-wordmark-sub">BIKE</span>
+            </div>
+          </a>
+        </div>
+        <nav class="hdr-nav" aria-label="Sticky Navigation">
+          <ul class="mmenu">
+            <li class="mmenu-item is-active"><a href="#top" class="mmenu-link">HOME</a></li>
+            <li class="mmenu-item"><a href="#company" class="mmenu-link">COMPANY</a></li>
+            <li class="mmenu-item"><a href="#brands" class="mmenu-link">BRANDS</a></li>
+            <li class="mmenu-item"><a href="#bikes" class="mmenu-link">BIKES</a></li>
+            <li class="mmenu-item"><a href="#spares" class="mmenu-link">SPARES / ACCESSORIES</a></li>
+            <li class="mmenu-item"><a href="#sale" class="mmenu-link">SALE</a></li>
+          </ul>
+        </nav>
+        <div class="hdr-links-wrap">
+          <button type="button" class="hdr-icon-btn js-search-trigger" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+          <button type="button" class="minicart-link js-cart-trigger" aria-label="Shopping Cart">
+            <span class="minicart-icon-wrap">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span class="minicart-qty">0</span>
+            </span>
+            <span class="minicart-total">INR 0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================== HERO SECTION ======================== -->
+  <main id="top">
+    <section class="holder fullwidth full-nopad mt-0" aria-label="Hero Showcase">
+      <div class="bnslider-wrapper">
+        <div class="bnslider bnslider--lg" id="heroSlider" data-autoplay="true" data-speed="5000">
+          <!-- Slide 1: Electric Bikes (Replicating Suncross Slide 1 layout) -->
+          <article class="bnslider-slide is-active" data-slide="0">
+            <div class="bnslider-image slide-bg-1"></div>
+            <div class="bnslider-scene">
+              <div class="hero-brand-badge">
+                <img src="assets/images/logo.jpg" alt="Build My Bike" class="hero-badge-logo" />
+                <span class="hero-badge-name">BUILD MY BIKE</span>
+              </div>
+              <h1 class="hero-headline">POWER EVERY JOURNEY</h1>
+              <p class="hero-subline">BUILD MY BIKE ELECTRIC SERIES</p>
+
+              <div class="hero-lineup hero-lineup-3">
+                <!-- Bike 1: Overvolt Style E-MTB -->
+                <div class="bike-card">
+                  <span class="bike-tag">VOLT<em>PRO</em></span>
+                  <svg class="bike-svg" viewBox="0 0 380 230" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Volt Pro Electric MTB">
+                    <!-- Shadow -->
+                    <ellipse cx="190" cy="216" rx="155" ry="9" fill="rgba(11,21,40,0.16)"/>
+                    <!-- Rear Wheel -->
+                    <circle cx="82" cy="155" r="54" stroke="#18202c" stroke-width="10"/>
+                    <circle cx="82" cy="155" r="46" stroke="#c8cdd4" stroke-width="2"/>
+                    <circle cx="82" cy="155" r="9" fill="#18202c"/>
+                    <path d="M82 109v92M36 155h92M49 122l66 66M115 122l-66 66" stroke="#9aa3af" stroke-width="1.4"/>
+                    <!-- Front Wheel -->
+                    <circle cx="298" cy="155" r="54" stroke="#18202c" stroke-width="10"/>
+                    <circle cx="298" cy="155" r="46" stroke="#c8cdd4" stroke-width="2"/>
+                    <circle cx="298" cy="155" r="9" fill="#18202c"/>
+                    <path d="M298 109v92M252 155h92M265 122l66 66M331 122l-66 66" stroke="#9aa3af" stroke-width="1.4"/>
+                    <!-- Frame -->
+                    <path d="M82 155 L155 155 L248 82 L145 86 Z" stroke="#cfd5dd" stroke-width="9" stroke-linejoin="round"/>
+                    <path d="M155 155 L140 68" stroke="#cfd5dd" stroke-width="8" stroke-linecap="round"/>
+                    <!-- Battery Down Tube -->
+                    <path d="M162 150 L248 84" stroke="#ff6b00" stroke-width="14" stroke-linecap="round"/>
+                    <!-- Front Fork -->
+                    <path d="M242 64 L298 155" stroke="#222a35" stroke-width="9" stroke-linecap="round"/>
+                    <!-- Handlebar & Stem -->
+                    <path d="M242 64 L250 48 L224 46" stroke="#18202c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Saddle -->
+                    <path d="M122 65 L158 65" stroke="#18202c" stroke-width="8" stroke-linecap="round"/>
+                    <!-- Crank -->
+                    <circle cx="155" cy="155" r="14" fill="#18202c" stroke="#ff6b00" stroke-width="3"/>
+                  </svg>
+                </div>
+
+                <!-- Bike 2: Compact Folding Fat E-Bike -->
+                <div class="bike-card">
+                  <span class="bike-tag">STORM<em>X</em></span>
+                  <svg class="bike-svg" viewBox="0 0 360 230" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Storm X Compact Folding E-Bike">
+                    <ellipse cx="180" cy="216" rx="138" ry="9" fill="rgba(11,21,40,0.16)"/>
+                    <!-- Fat Rear Wheel -->
+                    <circle cx="90" cy="166" r="42" stroke="#18202c" stroke-width="13"/>
+                    <circle cx="90" cy="166" r="33" stroke="#64748b" stroke-width="2"/>
+                    <circle cx="90" cy="166" r="8" fill="#18202c"/>
+                    <path d="M90 133v66M57 166h66M66 142l48 48M114 142l-48 48" stroke="#94a3b8" stroke-width="1.4"/>
+                    <!-- Fat Front Wheel -->
+                    <circle cx="270" cy="166" r="42" stroke="#18202c" stroke-width="13"/>
+                    <circle cx="270" cy="166" r="33" stroke="#64748b" stroke-width="2"/>
+                    <circle cx="270" cy="166" r="8" fill="#18202c"/>
+                    <path d="M270 133v66M237 166h66M246 142l48 48M294 142l-48 48" stroke="#94a3b8" stroke-width="1.4"/>
+                    <!-- Step-through Folding Frame -->
+                    <path d="M90 166 L156 166 L222 108 L142 110 Z" stroke="#13335a" stroke-width="11" stroke-linejoin="round"/>
+                    <path d="M156 166 L136 86" stroke="#13335a" stroke-width="8" stroke-linecap="round"/>
+                    <!-- Rear Rack -->
+                    <path d="M62 118 L128 118 M75 118 L90 166" stroke="#18202c" stroke-width="4" stroke-linecap="round"/>
+                    <!-- Tall Folding Stem -->
+                    <path d="M222 108 L270 166" stroke="#18202c" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M222 108 L242 46 L216 44" stroke="#18202c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Saddle -->
+                    <path d="M118 82 L152 82" stroke="#18202c" stroke-width="8" stroke-linecap="round"/>
+                    <circle cx="156" cy="166" r="12" fill="#18202c" stroke="#ff6b00" stroke-width="3"/>
+                  </svg>
+                </div>
+
+                <!-- Bike 3: e-Surge Pro Series -->
+                <div class="bike-card">
+                  <span class="bike-tag">e-SURGE <em>PRO</em></span>
+                  <svg class="bike-svg" viewBox="0 0 380 230" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="e-Surge Pro Series E-Bike">
+                    <ellipse cx="190" cy="216" rx="155" ry="9" fill="rgba(11,21,40,0.16)"/>
+                    <circle cx="82" cy="155" r="54" stroke="#18202c" stroke-width="10"/>
+                    <circle cx="82" cy="155" r="46" stroke="#9ca3af" stroke-width="2"/>
+                    <circle cx="82" cy="155" r="9" fill="#18202c"/>
+                    <path d="M82 109v92M36 155h92M49 122l66 66M115 122l-66 66" stroke="#9aa3af" stroke-width="1.4"/>
+                    <circle cx="298" cy="155" r="54" stroke="#18202c" stroke-width="10"/>
+                    <circle cx="298" cy="155" r="46" stroke="#9ca3af" stroke-width="2"/>
+                    <circle cx="298" cy="155" r="9" fill="#18202c"/>
+                    <path d="M298 109v92M252 155h92M265 122l66 66M331 122l-66 66" stroke="#9aa3af" stroke-width="1.4"/>
+                    <!-- Matte Charcoal Frame -->
+                    <path d="M82 155 L155 155 L248 82 L145 86 Z" stroke="#374151" stroke-width="9" stroke-linejoin="round"/>
+                    <path d="M155 155 L140 68" stroke="#374151" stroke-width="8" stroke-linecap="round"/>
+                    <!-- External Battery Pack -->
+                    <rect x="178" y="102" width="46" height="18" rx="4" transform="rotate(-38 178 102)" fill="#111827" stroke="#ff6b00" stroke-width="2"/>
+                    <path d="M242 64 L298 155" stroke="#18202c" stroke-width="9" stroke-linecap="round"/>
+                    <path d="M242 64 L250 48 L224 46" stroke="#18202c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M122 65 L158 65" stroke="#18202c" stroke-width="8" stroke-linecap="round"/>
+                    <circle cx="155" cy="155" r="14" fill="#18202c" stroke="#ff6b00" stroke-width="3"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2: Precision Drivetrain & Speed Series (Replicating Suncross Slide 2) -->
+          <article class="bnslider-slide" data-slide="1">
+            <div class="bnslider-image slide-bg-2"></div>
+            <div class="bnslider-scene">
+              <div class="hero-brand-badge">
+                <img src="assets/images/logo.jpg" alt="Build My Bike" class="hero-badge-logo" />
+                <span class="hero-badge-name">LINK TO PERFECTION</span>
+              </div>
+              <h2 class="hero-headline">POWER <span class="accent-orange">EVERY RIDE</span></h2>
+              <p class="hero-subline">PRO DRIVETRAIN &amp; PERFORMANCE ROAD SERIES</p>
+
+              <div class="hero-lineup hero-lineup-5">
+                <div class="spec-pillar">
+                  <span class="spec-code">8-SPEED</span>
+                  <span class="spec-sub">ENDURANCE</span>
+                  <div class="spec-bar"></div>
+                </div>
+                <div class="spec-pillar">
+                  <span class="spec-code">9-SPEED</span>
+                  <span class="spec-sub">ALL-ROAD</span>
+                  <div class="spec-bar"></div>
+                </div>
+                <div class="spec-pillar is-featured">
+                  <span class="spec-code">10-SPEED</span>
+                  <span class="spec-sub">TURBO PRO</span>
+                  <div class="spec-bar"></div>
+                </div>
+                <div class="spec-pillar">
+                  <span class="spec-code">11-SPEED</span>
+                  <span class="spec-sub">AERO RACE</span>
+                  <div class="spec-bar"></div>
+                </div>
+                <div class="spec-pillar">
+                  <span class="spec-code">12-SPEED</span>
+                  <span class="spec-sub">CARBON ELITE</span>
+                  <div class="spec-bar"></div>
+                </div>
+              </div>
+              <p class="hero-footer-caption">CUSTOM BUILT PERFORMANCE CYCLES &amp; DRIVETRAINS</p>
+            </div>
+          </article>
+
+          <!-- Slide 3: Kids & Junior Series (Replicating Suncross Slide 3) -->
+          <article class="bnslider-slide" data-slide="2">
+            <div class="bnslider-image slide-bg-3"></div>
+            <div class="bnslider-scene">
+              <div class="hero-brand-badge">
+                <img src="assets/images/logo.jpg" alt="Build My Bike" class="hero-badge-logo" />
+                <span class="hero-badge-name">JUNIOR SERIES</span>
+              </div>
+              <h2 class="hero-headline">RIDE INTO <span class="accent-orange">FUN!</span></h2>
+              <p class="hero-subline">TRAIL HUNTER JR &bull; SWOOP &bull; VENETO 20 &bull; MXR</p>
+
+              <div class="hero-lineup hero-lineup-4">
+                <div class="bike-card">
+                  <span class="bike-tag">TRAIL HUNTER <em>JR</em></span>
+                  <svg class="bike-svg" viewBox="0 0 320 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="160" cy="196" rx="122" ry="8" fill="rgba(11,21,40,0.16)"/>
+                    <circle cx="72" cy="144" r="44" stroke="#18202c" stroke-width="9"/>
+                    <circle cx="72" cy="144" r="36" stroke="#ff6b00" stroke-width="2.5"/>
+                    <circle cx="248" cy="144" r="44" stroke="#18202c" stroke-width="9"/>
+                    <circle cx="248" cy="144" r="36" stroke="#ff6b00" stroke-width="2.5"/>
+                    <path d="M72 144 L132 144 L210 86 L124 90 Z" stroke="#ff6b00" stroke-width="8" stroke-linejoin="round"/>
+                    <path d="M132 144 L118 72 M205 70 L248 144 M205 70 L212 56 L190 54" stroke="#18202c" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M104 70 L132 70" stroke="#18202c" stroke-width="7" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="bike-card">
+                  <span class="bike-tag">SWOOP <em>20</em></span>
+                  <svg class="bike-svg" viewBox="0 0 320 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="160" cy="196" rx="122" ry="8" fill="rgba(11,21,40,0.16)"/>
+                    <circle cx="72" cy="144" r="44" stroke="#18202c" stroke-width="9"/>
+                    <circle cx="72" cy="144" r="36" stroke="#10b981" stroke-width="2.5"/>
+                    <circle cx="248" cy="144" r="44" stroke="#18202c" stroke-width="9"/>
+                    <circle cx="248" cy="144" r="36" stroke="#10b981" stroke-width="2.5"/>
+                    <path d="M72 144 L132 144 L210 86 L124 90 Z" stroke="#10b981" stroke-width="8" stroke-linejoin="round"/>
+                    <path d="M132 144 L118 72 M205 70 L248 144 M205 70 L212 56 L190 54" stroke="#18202c" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M104 70 L132 70" stroke="#18202c" stroke-width="7" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="bike-card">
+                  <span class="bike-tag">VENETO <em>20</em></span>
+                  <svg class="bike-svg" viewBox="0 0 320 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="160" cy="196" rx="122" ry="8" fill="rgba(11,21,40,0.16)"/>
+                    <circle cx="72" cy="144" r="44" stroke="#18202c" stroke-width="9"/>
+                    <circle cx="72" cy="144" r="36" stroke="#2563eb" stroke-width="2.5"/>
+                    <circle cx="248" cy="144" r="44" stroke="#18202c" stroke-width="9"/>
+                    <circle cx="248" cy="144" r="36" stroke="#2563eb" stroke-width="2.5"/>
+                    <path d="M72 144 L132 144 L210 86 L124 90 Z" stroke="#2563eb" stroke-width="8" stroke-linejoin="round"/>
+                    <path d="M132 144 L118 72 M205 70 L248 144 M205 70 L212 56 L190 54" stroke="#18202c" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M104 70 L132 70" stroke="#18202c" stroke-width="7" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="bike-card">
+                  <span class="bike-tag">MXR <em>PRO</em></span>
+                  <svg class="bike-svg" viewBox="0 0 320 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="160" cy="196" rx="122" ry="8" fill="rgba(11,21,40,0.16)"/>
+                    <circle cx="72" cy="144" r="44" stroke="#18202c" stroke-width="9"/>
+                    <circle cx="72" cy="144" r="36" stroke="#ef4444" stroke-width="2.5"/>
+                    <circle cx="248" cy="144" r="44" stroke="#18202c" stroke-width="9"/>
+                    <circle cx="248" cy="144" r="36" stroke="#ef4444" stroke-width="2.5"/>
+                    <path d="M72 144 L132 144 L210 86 L124 90 Z" stroke="#ef4444" stroke-width="8" stroke-linejoin="round"/>
+                    <path d="M132 144 L118 72 M205 70 L248 144 M205 70 L212 56 L190 54" stroke="#18202c" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M104 70 L132 70" stroke="#18202c" stroke-width="7" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 4: Hybrid Series (Replicating Suncross Slide 4) -->
+          <article class="bnslider-slide" data-slide="3">
+            <div class="bnslider-image slide-bg-4"></div>
+            <div class="bnslider-scene">
+              <div class="hero-brand-badge">
+                <img src="assets/images/logo.jpg" alt="Build My Bike" class="hero-badge-logo" />
+                <span class="hero-badge-name">HYBRID SERIES</span>
+              </div>
+              <h2 class="hero-headline">RIDE FASTER, <span class="accent-orange">RIDE FARTHER</span></h2>
+              <p class="hero-subline">INNOVATE &bull; DETOUR NUEVO &bull; CROSSRIDE</p>
+
+              <div class="hero-lineup hero-lineup-3">
+                <div class="bike-card">
+                  <span class="bike-tag">INNOVATE</span>
+                  <svg class="bike-svg" viewBox="0 0 380 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="190" cy="216" rx="155" ry="9" fill="rgba(11,21,40,0.16)"/>
+                    <circle cx="82" cy="155" r="54" stroke="#18202c" stroke-width="8"/>
+                    <circle cx="82" cy="155" r="47" stroke="#d1d5db" stroke-width="2"/>
+                    <circle cx="298" cy="155" r="54" stroke="#18202c" stroke-width="8"/>
+                    <circle cx="298" cy="155" r="47" stroke="#d1d5db" stroke-width="2"/>
+                    <path d="M82 155 L155 155 L248 82 L145 86 Z" stroke="#111827" stroke-width="8" stroke-linejoin="round"/>
+                    <path d="M155 155 L140 68 M242 64 L298 155 M242 64 L250 48 L224 46" stroke="#111827" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M122 65 L158 65" stroke="#ff6b00" stroke-width="8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="bike-card">
+                  <span class="bike-tag">DETOUR <em>NUEVO</em></span>
+                  <svg class="bike-svg" viewBox="0 0 380 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="190" cy="216" rx="155" ry="9" fill="rgba(11,21,40,0.16)"/>
+                    <circle cx="82" cy="155" r="54" stroke="#18202c" stroke-width="8"/>
+                    <circle cx="82" cy="155" r="47" stroke="#ff6b00" stroke-width="2"/>
+                    <circle cx="298" cy="155" r="54" stroke="#18202c" stroke-width="8"/>
+                    <circle cx="298" cy="155" r="47" stroke="#ff6b00" stroke-width="2"/>
+                    <path d="M82 155 L155 155 L248 82 L145 86 Z" stroke="#ff6b00" stroke-width="8" stroke-linejoin="round"/>
+                    <path d="M155 155 L140 68 M242 64 L298 155 M242 64 L250 48 L224 46" stroke="#18202c" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M122 65 L158 65" stroke="#18202c" stroke-width="8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="bike-card">
+                  <span class="bike-tag">CROSSRIDE</span>
+                  <svg class="bike-svg" viewBox="0 0 380 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="190" cy="216" rx="155" ry="9" fill="rgba(11,21,40,0.16)"/>
+                    <circle cx="82" cy="155" r="54" stroke="#18202c" stroke-width="8"/>
+                    <circle cx="82" cy="155" r="47" stroke="#9ca3af" stroke-width="2"/>
+                    <circle cx="298" cy="155" r="54" stroke="#18202c" stroke-width="8"/>
+                    <circle cx="298" cy="155" r="47" stroke="#9ca3af" stroke-width="2"/>
+                    <path d="M82 155 L155 155 L248 82 L145 86 Z" stroke="#e2e8f0" stroke-width="8" stroke-linejoin="round"/>
+                    <path d="M155 155 L140 68 M242 64 L298 155 M242 64 L250 48 L224 46" stroke="#18202c" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M122 65 L158 65" stroke="#18202c" stroke-width="8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Circular Prev / Next Arrows (Exact Suncross 48x48 styling) -->
+        <div class="bnslider-arrows">
+          <button type="button" class="slick-prev" id="heroPrev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button type="button" class="slick-next" id="heroNext" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+        <!-- Bottom-Center Translucent Pill Pagination Dots -->
+        <div class="bnslider-dots">
+          <ul class="slick-dots" id="heroDots" role="tablist">
+            <li class="slick-active"><button type="button" data-slide="0" aria-label="Slide 1"></button></li>
+            <li><button type="button" data-slide="1" aria-label="Slide 2"></button></li>
+            <li><button type="button" data-slide="2" aria-label="Slide 3"></button></li>
+            <li><button type="button" data-slide="3" aria-label="Slide 4"></button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FLOATING WIDGETS (Matching Suncross) ======================== -->
+  <!-- Right-edge Social Share Bar -->
+  <aside class="share-dock" aria-label="Social Share">
+    <div class="share-count">
+      <strong>15.4k</strong>
+      <span>Shares</span>
+    </div>
+    <a href="#share-fb" class="share-btn" aria-label="Share on Facebook">f</a>
+    <a href="#share-x" class="share-btn" aria-label="Share on X">𝕏</a>
+    <a href="#share-in" class="share-btn" aria-label="Share on LinkedIn">in</a>
+    <a href="#share-wa" class="share-btn" aria-label="Share on WhatsApp">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.2 1.1-1.7 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.3.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.1.1-.3.3-.4.4-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.8.8 2.1 1 .3.2.5.2.6.4.1.2.1.8-.1 1.4z"/></svg>
+    </a>
+  </aside>
+
+  <!-- Bottom-right WhatsApp Chat Pill -->
+  <a href="#chat" class="whatsapp-pill" aria-label="Chat with us">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.2 1.1-1.7 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.3.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.1.1-.3.3-.4.4-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.8.8 2.1 1 .3.2.5.2.6.4.1.2.1.8-.1 1.4z"/></svg>
+    <span>Chat with us</span>
+  </a>
+
+  <!-- Bottom Fixed Ticker Bar (Matching Suncross) -->
+  <div class="bottom-ticker" role="region" aria-label="Notice">
+    <div class="ticker-track">
+      <span>BUILD MY BIKE — All specifications, colors, and pricing are subject to change without prior notice or obligation according to market conditions. Custom frame sizing and nationwide delivery available.</span>
+      <span>BUILD MY BIKE — All specifications, colors, and pricing are subject to change without prior notice or obligation according to market conditions. Custom frame sizing and nationwide delivery available.</span>
+    </div>
+  </div>
+
+  <!-- ======================== SEARCH OVERLAY ======================== -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="container search-overlay-inner">
+      <input type="search" class="search-input" placeholder="Search bikes, brands, e-bikes, or accessories..." />
+      <button type="button" class="search-close" id="searchClose" aria-label="Close search">&times;</button>
+    </div>
+  </div>
+
+  <!-- ======================== MOBILE DRAWER ======================== -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <span>MENU</span>
+      <button type="button" id="mobileMenuClose" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-drawer-list">
+      <li><a href="#top" class="is-active">HOME</a></li>
+      <li><a href="#company">COMPANY</a></li>
+      <li><a href="#brands">BRANDS</a></li>
+      <li><a href="#bikes">BIKES</a></li>
+      <li><a href="#spares">SPARES / ACCESSORIES</a></li>
+      <li><a href="#sale">SALE <span class="badge-hot-inline">HOT</span></a></li>
+    </ul>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- ======================== MINI CART DRAWER ======================== -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer-head">
+      <h3>YOUR CART</h3>
+      <button type="button" id="cartClose" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-drawer-body">
+      <p class="cart-empty">Your shopping bag is currently empty.</p>
+      <a href="#bikes" class="btn-primary-orange" id="cartExploreBtn">EXPLORE BIKES</a>
+    </div>
+  </aside>
+
+  <!-- ======================== SIMPLE MODAL ======================== -->
+  <div class="bmb-modal" id="infoModal" aria-hidden="true">
+    <div class="bmb-modal-card">
+      <button type="button" class="bmb-modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="bmb-modal-brand">
+        <img src="assets/images/logo.jpg" alt="Build My Bike" />
+      </div>
+      <h3 id="modalTitle">Build My Bike</h3>
+      <p id="modalDesc">Sign in or subscribe for exclusive Build My Bike launches and custom build offers.</p>
+      <form class="bmb-modal-form" onsubmit="event.preventDefault(); document.getElementById('modalClose').click();">
+        <input type="email" required placeholder="Enter your email address" />
+        <button type="submit" class="btn-primary-orange">CONTINUE</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
